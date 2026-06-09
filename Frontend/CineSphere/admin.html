@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSphere - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>CineSphere Admin</h1>
+
+        <nav>
+            <a href="index.html">Akış</a>
+            <a href="movies.html">Keşfet</a>
+            <a href="profile.html">Profil</a>
+            <a href="members.html">Üyeler</a>
+            <a href="admin.html">Admin</a>
+            <button id="logoutBtn">Çıkış</button>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="page-header">
+            <h2>Admin Paneli</h2>
+            <p>Sistem istatistiklerini ve içerikleri yönet.</p>
+        </section>
+
+        <section id="dashboardGrid" class="dashboard-grid"></section>
+
+        <section class="list-section">
+            <h2>Kullanıcılar</h2>
+            <div id="usersList" class="admin-list"></div>
+        </section>
+
+        <section class="list-section">
+            <h2>Film/Dizi Ekle</h2>
+
+            <form id="movieForm" class="admin-form">
+                <input id="movieTitle" placeholder="Başlık" required>
+                <input id="movieYear" type="number" placeholder="Yıl">
+                <input id="moviePoster" placeholder="Poster URL">
+                <select id="movieType" required>
+                    <option value="Movie">Film</option>
+                    <option value="Series">Dizi</option>
+                </select>
+                <input id="movieGenre" placeholder="Tür">
+                <input id="movieDirector" placeholder="Yönetmen">
+                <input id="movieCast" placeholder="Başrol oyuncuları">
+                <input id="movieRating" type="number" step="0.1" placeholder="IMDb puanı">
+                <input id="movieImdbUrl" placeholder="IMDb URL">
+                <textarea id="movieDescription" rows="3" placeholder="Açıklama"></textarea>
+                <button type="submit">Ekle</button>
+            </form>
+
+            <p id="movieMessage" class="message"></p>
+        </section>
+
+        <section class="list-section">
+            <h2>İncelemeler</h2>
+            <div id="reviewsAdminList" class="admin-list"></div>
+        </section>
+
+        <section class="list-section">
+            <h2>Yorumlar</h2>
+            <div id="commentsAdminList" class="admin-list"></div>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

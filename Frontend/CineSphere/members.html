@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSphere - Üyeler</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>CineSphere</h1>
+
+        <nav>
+            <a href="index.html">Akış</a>
+            <a href="movies.html">Keşfet</a>
+            <a href="profile.html">Profil</a>
+            <a href="members.html">Üyeler</a>
+            <a href="admin.html" id="adminLink" class="hidden">Admin</a>
+            <button id="logoutBtn">Çıkış</button>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="page-header">
+            <h2>Üyeler</h2>
+            <p>CineSphere kullanıcılarını keşfet ve takip et.</p>
+        </section>
+
+        <section id="membersList" class="members-grid"></section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/members.js"></script>
+</body>
+</html>

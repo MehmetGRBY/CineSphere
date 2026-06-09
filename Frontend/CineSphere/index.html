@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSphere - Ana Sayfa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>CineSphere</h1>
+
+        <nav>
+            <a href="index.html">Akış</a>
+            <a href="movies.html">Keşfet</a>
+            <a href="profile.html">Profil</a>
+            <a href="members.html">Üyeler</a>
+            <a href="admin.html" id="adminLink" class="hidden">Admin</a>
+            <button id="logoutBtn">Çıkış</button>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="page-header">
+            <h2>Ana Akış</h2>
+            <p>Topluluğun incelemelerini, takip ettiklerini ve önerileri keşfet.</p>
+        </section>
+
+        <section class="feed-tabs">
+            <button id="publicFeedBtn" class="active-tab">Herkese Açık</button>
+            <button id="followingFeedBtn">Takip Ettiklerim</button>
+        </section>
+
+        <section class="home-layout">
+            <div>
+                <section class="list-section">
+                    <h2>İncelemeler</h2>
+                    <div id="feedList" class="reviews-list"></div>
+                </section>
+            </div>
+
+            <aside>
+                <section class="list-section">
+                    <h2>Top Rated</h2>
+                    <div id="topRatedList" class="side-movie-list"></div>
+                </section>
+
+                <section class="list-section">
+                    <h2>Öneriler</h2>
+                    <div id="recommendationsList" class="side-movie-list"></div>
+                </section>
+            </aside>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSphere - Giriş</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="auth-page">
+        <section class="auth-card">
+            <h1>CineSphere</h1>
+            <p>Film ve dizi dünyana giriş yap.</p>
+
+            <form id="loginForm">
+                <label for="email">E-posta</label>
+                <input type="email" id="email" required>
+
+                <label for="password">Şifre</label>
+                <input type="password" id="password" required>
+
+                <button type="submit">Giriş Yap</button>
+            </form>
+
+            <p id="loginMessage" class="message"></p>
+
+            <p class="auth-link">
+                Hesabın yok mu?
+                <a href="register.html">Kayıt ol</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

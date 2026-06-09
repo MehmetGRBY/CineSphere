@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSphere - Detay</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>CineSphere</h1>
+
+        <nav>
+            <a href="index.html">Akış</a>
+            <a href="movies.html">Keşfet</a>
+            <a href="profile.html">Profil</a>
+            <a href="members.html">Üyeler</a>
+            <a href="admin.html" id="adminLink" class="hidden">Admin</a>
+            <button id="logoutBtn">Çıkış</button>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section id="movieDetail" class="detail-layout"></section>
+
+        <section class="action-panel">
+    <button id="favoriteBtn">Favoriye Ekle</button>
+    <button id="wantToWatchBtn" class="secondary-btn">İzlemek İstiyorum</button>
+    <button id="watchedBtn" class="secondary-btn">İzledim</button>
+</section>
+
+<p id="actionMessage" class="message"></p>
+
+        <section class="review-form-section">
+            <h2>İnceleme Yaz</h2>
+
+            <form id="reviewForm">
+                <label for="rating">Puan</label>
+                <select id="rating" required>
+                    <option value="">Puan seç</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+
+                <label for="visibility">Görünürlük</label>
+                <select id="visibility">
+                    <option value="Public">Herkese açık</option>
+                    <option value="FollowersOnly">Sadece takipçiler</option>
+                </select>
+
+                <label for="reviewText">İnceleme</label>
+                <textarea id="reviewText" rows="4" placeholder="Düşüncelerini yaz..."></textarea>
+
+                <button type="submit">Paylaş</button>
+            </form>
+
+            <p id="reviewMessage" class="message"></p>
+        </section>
+
+        <section class="reviews-section">
+            <h2>İncelemeler</h2>
+            <div id="reviewsList" class="reviews-list"></div>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/reviews.js"></script>
+</body>
+</html>

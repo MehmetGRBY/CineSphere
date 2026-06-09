@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSphere - Filmler ve Diziler</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>CineSphere</h1>
+
+        <nav>
+            <a href="index.html">Akış</a>
+            <a href="movies.html">Keşfet</a>
+            <a href="profile.html">Profil</a>
+            <a href="members.html">Üyeler</a>
+            <a href="admin.html" id="adminLink" class="hidden">Admin</a>
+            <button id="logoutBtn">Çıkış</button>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="page-header">
+            <h2>Filmler ve Diziler</h2>
+            <p>IMDb Top 250 film ve dizilerini keşfet.</p>
+        </section>
+
+        <section class="toolbar">
+            <input type="text" id="searchInput" placeholder="Film, dizi, tür veya yönetmen ara...">
+
+            <select id="typeFilter">
+                <option value="">Tümü</option>
+                <option value="Movie">Filmler</option>
+                <option value="Series">Diziler</option>
+            </select>
+        </section>
+
+        <section id="moviesGrid" class="movies-grid"></section>
+
+        <p id="moviesMessage" class="message"></p>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/movies.js"></script>
+</body>
+</html>
